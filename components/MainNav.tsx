@@ -88,8 +88,15 @@ export function MainNav() {
       </div>
 
       {open && (
-        <div className="absolute left-0 right-0 top-[68px] z-20 px-4 sm:hidden">
-          <div className="nav-blur flex flex-col gap-1 rounded-3xl px-4 py-4">
+        <div className="fixed inset-0 z-20 sm:hidden">
+          <button
+            type="button"
+            aria-label="Închide meniul"
+            className="absolute inset-0 bg-black/90"
+            onClick={() => setOpen(false)}
+          />
+          <div className="relative mt-[72px] px-4">
+            <div className="flex flex-col gap-1 rounded-3xl border border-apus-outline bg-apus-bg/95 px-4 py-4 shadow-panel-soft">
             {links.map((link) => {
               const active =
                 link.href === "/"
@@ -120,6 +127,7 @@ export function MainNav() {
             >
               Sună acum · 0764 573 546
             </Link>
+            </div>
           </div>
         </div>
       )}

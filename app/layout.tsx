@@ -56,7 +56,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div className="noise-overlay" aria-hidden="true" />
         <div className="relative flex min-h-screen flex-col">
           <header className="sticky top-0 z-30">
-            <div className="section-shell pt-4 pb-0">
+            <div className="section-shell pt-2 pb-0">
               <MainNav />
             </div>
           </header>
