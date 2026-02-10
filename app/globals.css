@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  @apply bg-apus-bg text-apus-ink antialiased;
+}
+
+body {
+  font-family: theme("fontFamily.sans");
+}
+
+::selection {
+  background: rgba(245, 193, 92, 0.35);
+  color: #f7f5f0;
+}
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  z-index: 10;
+}
+
+.section-shell {
+  @apply relative mx-auto max-w-screen-2xl px-4 py-20 sm:px-8 lg:px-10;
+}
+
+.tag-pill {
+  @apply inline-flex items-center rounded-full border border-apus-outline bg-apus-surface/60 px-3 py-1 text-[11px] uppercase tracking-[0.22em] text-apus-muted backdrop-blur;
+}
+
+.grid-split {
+  @apply grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)];
+}
+
+.floating-badge {
+  @apply rounded-3xl border border-apus-outline bg-apus-surface-soft/90 px-5 py-4 shadow-panel-soft backdrop-blur;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-apus-gold px-7 py-3 text-sm font-semibold text-black shadow-glow-gold transition hover:-translate-y-0.5 hover:bg-apus-gold-soft;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-apus-outline bg-transparent px-6 py-2.5 text-sm font-medium text-apus-ink/80 transition hover:bg-apus-surface-soft;
+}
+
+.stroke-title {
+  text-shadow: 0 0 32px rgba(0, 0, 0, 0.9);
+}
+
+.nav-blur {
+  @apply border border-apus-outline bg-apus-bg/65 shadow-panel-soft backdrop-blur-xl;
+}
+
+.card-split {
+  @apply relative overflow-hidden rounded-3xl border border-apus-outline bg-gradient-to-br from-apus-surface via-apus-surface-soft to-[#1b1116] shadow-panel-soft;
+}
+
+.service-pill {
+  @apply inline-flex items-center gap-2 rounded-full border border-apus-outline/70 bg-apus-bg/40 px-3 py-1 text-xs text-apus-muted;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(120deg, #f5c15c, #ffdd9f);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-rose {
+  background: linear-gradient(130deg, #ff8f9c, #f5c15c);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.legal-prose h1,
+.legal-prose h2,
+.legal-prose h3 {
+  @apply font-display text-apus-ink;
+}
+
+.legal-prose h1 {
+  @apply mb-6 text-3xl;
+}
+
+.legal-prose h2 {
+  @apply mt-10 mb-3 text-xl;
+}
+
+.legal-prose p {
+  @apply mb-4 text-sm leading-relaxed text-apus-muted;
+}
+
+.legal-prose ul {
+  @apply mb-4 list-disc pl-5 text-sm text-apus-muted;
+}
+
