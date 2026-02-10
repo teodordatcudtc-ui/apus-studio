@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export function Hero() {
   return (
-    <section className="section-shell pt-8 sm:pt-10 lg:pt-16">
+    <section className="section-shell pt-3 sm:pt-6 lg:pt-14">
       <div className="grid-split items-center gap-14 lg:items-stretch">
         <div className="relative flex flex-col justify-center space-y-8">
           <span className="tag-pill w-fit">
